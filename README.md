@@ -1,6 +1,10 @@
-## Hi there 👋
+## Hi, I'm Abdul Basit 👋
 
-Welcome to my GitHub! I'm building and learning in public.
+📊 **Analytics Engineer**, turning raw data into reliable, well-modelled insights
+
+🛡️ **Director of Eyeview Security Pty Ltd**
+
+Welcome to my GitHub, where I share what I'm building and learning.
 
 ### 🚀 Projects
 
@@ -15,11 +19,15 @@ Welcome to my GitHub! I'm building and learning in public.
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
 
+### 💬 Ask me about
+
+- Analytics engineering and data modelling
+- Building and running a business
+
 <!--
-Edit this section to tell people about yourself, for example:
+More you could add:
 
 - 🔭 I’m currently working on ...
 - 🌱 I’m currently learning ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
+- 📫 How to reach me: (LinkedIn, website or email)
 -->
